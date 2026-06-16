@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ],
+
+  "compilerOptions": {
+    "strict": true, // Must have
+    "noUnusedLocals": true, // Prevents dead code
+    "noUnusedParameters": true, // Clean code
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true // Avoids Mac/Windows bugs
+  }
+}
